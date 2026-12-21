@@ -41,11 +41,11 @@ I enjoy bringing **AI into real products**: RAG assistants with vector search, L
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin&theme=dark" alt="Languages" />
   <br/><sub><b>Languages</b> · SQL · HTML/CSS</sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,nestjs,express,fastapi&theme=dark" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,astro,nodejs,nestjs,express,fastapi&theme=dark" alt="Frameworks" />
   <br/><sub><b>Frontend · Backend · Mobile</b> · React Native · Expo · Zustand · TanStack Query</sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,firebase&theme=dark" alt="Data" />
-  <br/><sub><b>Data &amp; AI</b> · pgvector · RAG · LLMs (Gemini, Llama via NVIDIA NIM, OpenAI) · TensorFlow/Keras</sub><br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,jenkins,jest,vitest,git,figma&theme=dark" alt="DevOps and tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,firebase,tensorflow&theme=dark" alt="Data" />
+  <br/><sub><b>Data &amp; AI</b> · pgvector · RAG · LLMs (Gemini, Llama via NVIDIA NIM, OpenAI) · Keras</sub><br/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,jenkins,jest,vitest,git,gitlab,sentry,figma&theme=dark" alt="DevOps and tools" />
   <br/><sub><b>DevOps &amp; Tools</b> · MinIO/S3 · Render · pytest</sub>
 </p>
 
