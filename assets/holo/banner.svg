@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-label="Edwin Burgos, Software and AI Developer, La Paz, Bolivia">
+<title>Edwin Burgos · Software &amp; AI Developer</title>
+<style>.spin{transform-box:fill-box;transform-origin:center;animation:sp 40s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.sw{animation:sw 7s ease-in-out infinite}@keyframes sw{0%{transform:translateX(-240px)}70%,100%{transform:translateX(1200px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#f472b6"/></linearGradient><clipPath id="bx"><rect x="1" y="1" width="958" height="248" rx="16"/></clipPath>
+<linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="248" rx="16" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#bx)"><rect x="0" y="246" width="960" height="3" fill="url(#lg)"/><rect class="sw" x="0" y="246" width="200" height="3" fill="url(#sg)"/></g>
+<text x="56" y="66" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="14" fill="#8b949e">Hi there, I'm</text>
+<text x="53" y="126" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">Edwin Burgos</text>
+<g opacity="0"><animate attributeName="opacity" dur="9s" begin="0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333;1" values="1;0;0"/>
+<clipPath id="c0"><rect x="56" y="150" width="0" height="30"><animate attributeName="width" dur="9s" begin="0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.0054;0.0108;0.0163;0.0217;0.0271;0.0325;0.0379;0.0433;0.0488;0.0542;0.0596;0.065;0.0704;0.0758;0.0813;0.0867;0.0921;0.0975;0.1029;0.1083;0.1138;0.1192;0.1246;0.13;0.333;1" values="0.0;10.7;21.4;32.1;42.8;53.5;64.2;74.9;85.6;96.3;107.0;117.7;128.4;139.0;149.7;160.4;171.1;181.8;192.5;203.2;213.9;224.6;235.3;246.0;256.7;0;0"/></rect></clipPath>
+<text clip-path="url(#c0)" x="56" y="172" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="18" fill="url(#lg)">Software &amp; AI Developer</text></g><g opacity="0"><animate attributeName="opacity" dur="9s" begin="3s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333;1" values="1;0;0"/>
+<clipPath id="c1"><rect x="56" y="150" width="0" height="30"><animate attributeName="width" dur="9s" begin="3s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.0054;0.0108;0.0163;0.0217;0.0271;0.0325;0.0379;0.0433;0.0488;0.0542;0.0596;0.065;0.0704;0.0758;0.0813;0.0867;0.0921;0.0975;0.1029;0.1083;0.1138;0.1192;0.1246;0.13;0.333;1" values="0.0;12.5;25.0;37.5;50.1;62.6;75.1;87.6;100.1;112.6;125.1;137.6;150.2;162.7;175.2;187.7;200.2;212.7;225.2;237.7;250.2;262.8;275.3;287.8;300.3;0;0"/></rect></clipPath>
+<text clip-path="url(#c1)" x="56" y="172" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="18" fill="url(#lg)">Frontend Developer @ Indigo</text></g><g opacity="0"><animate attributeName="opacity" dur="9s" begin="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.333;1" values="1;0;0"/>
+<clipPath id="c2"><rect x="56" y="150" width="0" height="30"><animate attributeName="width" dur="9s" begin="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.0054;0.0108;0.0163;0.0217;0.0271;0.0325;0.0379;0.0433;0.0488;0.0542;0.0596;0.065;0.0704;0.0758;0.0813;0.0867;0.0921;0.0975;0.1029;0.1083;0.1138;0.1192;0.1246;0.13;0.333;1" values="0.0;11.2;22.3;33.5;44.6;55.8;66.9;78.1;89.2;100.4;111.5;122.7;133.8;145.0;156.1;167.3;178.4;189.6;200.7;211.9;223.0;234.2;245.3;256.4;267.6;0;0"/></rect></clipPath>
+<text clip-path="url(#c2)" x="56" y="172" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="18" fill="url(#lg)">Building with RAG &amp; LLMs</text></g>
+<text x="56" y="212" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#8b949e">La Paz, Bolivia  ·  Web  ·  Mobile  ·  Applied AI</text>
+<g transform="translate(820 118)">
+<circle r="70" fill="none" stroke="#30363d"/>
+<g class="spin"><circle r="48" fill="none" stroke="#30363d" stroke-dasharray="2 8"/><circle cx="48" cy="0" r="3.5" fill="#60a5fa"/></g>
+<path d="M0-38L7-7L38 0L7 7L0 38L-7 7L-38 0L-7-7Z" fill="url(#lg)"/>
+</g></svg>

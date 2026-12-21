@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" role="img" aria-label="Plantini: Volunteering app for UPB students with live applications, maps and hour goals.">
+<title>Plantini</title><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<rect x=".5" y=".5" width="439" height="209" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="28" y="0" width="40" height="2" fill="url(#lg)"/>
+<text x="28" y="42" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="11.5" fill="#8b949e">Mobile</text>
+<text x="28" y="76" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#e6edf3">Plantini</text>
+<text x="28" y="108" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c9d1d9">Volunteering app for UPB students with</text><text x="28" y="130" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#c9d1d9">live applications, maps and hour goals.</text>
+<text x="28" y="180" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,monospace" font-size="12" fill="#60a5fa">React Native · Expo · Supabase</text>
+<text x="412" y="180" text-anchor="end" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#8b949e">view repo →</text>
+</svg>

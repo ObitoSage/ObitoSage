@@ -1,44 +1,42 @@
 <div align="center">
 
-<img src="./assets/profile-header.svg" width="100%" alt="Edwin Burgos — Software &amp; AI Developer. Web, mobile and applied AI. La Paz, Bolivia." />
+<img src="./assets/holo/banner.svg" width="100%" alt="Edwin Burgos · Software & AI Developer · La Paz, Bolivia" />
 
 <br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/edwin-josue-burgos-ovale-16204a3b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:burgos3du@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-La_Paz,_Bolivia-67E8F9?style=for-the-badge&labelColor=0D1117" alt="Based in La Paz, Bolivia" />
-  <img src="https://komarev.com/ghpvc/?username=ObitoSage&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+<a href="https://www.linkedin.com/in/edwin-josue-burgos-ovale-16204a3b5/"><img src="./assets/holo/badge-linkedin.svg" height="32" alt="LinkedIn" /></a>
+<a href="mailto:burgos3du@gmail.com"><img src="./assets/holo/badge-email.svg" height="32" alt="Email" /></a>
+<img src="./assets/holo/badge-indigo.svg" height="32" alt="Frontend @ Indigo" />
+<img src="./assets/holo/badge-lapaz.svg" height="32" alt="La Paz, Bolivia" />
 
 </div>
 
 <br/>
 
-### 👋 About me
+<img src="./assets/holo/h-about.svg" width="100%" alt="About me" />
 
-I'm a **Computer Systems Engineering student** at Universidad Privada Boliviana (UPB) and a **software developer** who builds web and mobile products end to end — from **React and React Native** interfaces to **NestJS, Express and FastAPI** APIs backed by PostgreSQL, MongoDB and Supabase.
+I'm a **Systems Engineering student** at Universidad Privada Boliviana (UPB) and a **frontend developer at Indigo**. I build web and mobile products end to end, from **React and React Native** interfaces to **NestJS, Express and FastAPI** APIs backed by PostgreSQL, MongoDB and Supabase.
 
-I enjoy bringing **AI into real products**: RAG assistants with vector search, LLM-powered chat and data pipelines. Two-time hackathon winner in 2026, used to working in teams and turning real problems into working software.
+I enjoy bringing **AI into real products**: RAG assistants with vector search, LLM-powered chat and data pipelines. Used to working in teams and turning real problems into working software.
 
-<img src="./assets/metrics.svg" width="100%" alt="6 featured projects · 1,700+ procedures in RAG · 2x hackathon 1st place · 3 platforms covered" />
+<img src="./assets/holo/highlights.svg" width="100%" alt="1,700+ procedures indexed in SuperAMI · 1st place, Solutions for My City Hackathon · 3 platforms: web, mobile, AI" />
 
 <br/>
 
-### 🚀 Projects
+<img src="./assets/holo/h-projects.svg" width="100%" alt="Featured projects" />
 
 <p align="center">
-  <a href="https://github.com/ObitoSage/superAMI"><img src="./assets/card-superami.svg" width="49%" alt="SuperAMI — AI assistant for Bolivian government procedures" /></a>
-  <a href="https://github.com/ObitoSage/VoluntariadoUPB"><img src="./assets/card-plantini.svg" width="49%" alt="Plantini — Volunteering app for UPB students" /></a>
-  <a href="https://github.com/ObitoSage/Advanced_Databases"><img src="./assets/card-fetchecommerce.svg" width="49%" alt="fetchEcommerce — Multi-store e-commerce" /></a>
-  <a href="https://github.com/ObitoSage/Learning-Agent/tree/main/backend/src/modules/repository_documents"><img src="./assets/card-learning-agent.svg" width="49%" alt="Learning Agent — RAG document pipeline" /></a>
-  <a href="https://github.com/ObitoSage/finance"><img src="./assets/card-plata-clara.svg" width="49%" alt="Plata Clara — Personal finance app" /></a>
-  <img src="./assets/card-text-classifier.svg" width="49%" alt="AI Text Classifier — Classical ML vs. BiLSTM vs. Transformers" />
+  <a href="https://github.com/ObitoSage/superAMI"><img src="./assets/holo/card-superami.svg" width="49%" alt="SuperAMI · AI assistant for Bolivian government procedures" /></a>
+  <a href="https://github.com/ObitoSage/VoluntariadoUPB"><img src="./assets/holo/card-plantini.svg" width="49%" alt="Plantini · Volunteering app for UPB students" /></a>
+  <a href="https://github.com/ObitoSage/Learning-Agent/tree/main/backend/src/modules/repository_documents"><img src="./assets/holo/card-learning-agent.svg" width="49%" alt="Learning Agent · RAG document pipeline" /></a>
+  <a href="https://github.com/ObitoSage/finance"><img src="./assets/holo/card-plata-clara.svg" width="49%" alt="Plata Clara · Personal finance app" /></a>
 </p>
+
+<p align="center"><sub>More: <a href="https://github.com/ObitoSage/Advanced_Databases">fetchEcommerce</a> · AI Text Classifier (Classical ML vs. BiLSTM vs. Transformers)</sub></p>
 
 <br/>
 
-### 🛠️ Tech stack
+<img src="./assets/holo/h-stack.svg" width="100%" alt="Tech stack" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin&theme=dark" alt="Languages" />
@@ -55,27 +53,16 @@ I enjoy bringing **AI into real products**: RAG assistants with vector search, L
 
 <br/>
 
-### 🏆 Achievements
+<img src="./assets/holo/h-awards.svg" width="100%" alt="Recognition" />
 
-- 🥇 **1st place · Solutions for My City Hackathon 2026** — Municipal Government of La Paz, with SuperAMI
-- 🥇 **1st place · April FinTech Challenge 2026** — Incubatec · Solydes · UPB
-- 🎓 **B.S. in Computer Systems Engineering** — Universidad Privada Boliviana (UPB) · 2023–Present
-- 🌎 **Languages:** Spanish (native) · English (high-intermediate)
+<img src="./assets/holo/awards.svg" width="100%" alt="1st place, Solutions for My City Hackathon 2026 · 1st place, April FinTech Challenge 2026" />
 
-<br/>
+<p><sub>🎓 B.S. in Computer Systems Engineering, UPB · 2023–Present &nbsp;·&nbsp; 🌎 Spanish (native) · English (high-intermediate)</sub></p>
 
-<details>
-<summary><b>🎮 My contributions, as a space shooter</b></summary>
-
-<br />
+<img src="./assets/holo/h-contrib.svg" width="100%" alt="My contributions" />
 
 <img src="./game.gif" width="100%" alt="Space shooter animation generated from my GitHub contribution graph" />
 
-</details>
-
 <br/>
 
-<p align="center">
-  Have an idea involving <b>web, mobile or AI</b>? Let's talk.<br />
-  <a href="mailto:burgos3du@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/edwin-josue-burgos-ovale-16204a3b5/">LinkedIn</a>
-</p>
+<p align="center"><sub>Have an idea involving web, mobile or AI? Let's talk · <a href="mailto:burgos3du@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/edwin-josue-burgos-ovale-16204a3b5/">LinkedIn</a></sub></p>
